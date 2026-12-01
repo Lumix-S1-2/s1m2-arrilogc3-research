@@ -1,0 +1,4 @@
+7c0845dd803e58fa83ae8aa15724bb36c0637fdfd2752ff727defbc5d0afc779  LogC3-EI800-DR-Boost-off.bin
+6aebc38bd9e0368853cdfc99fc053e90bb71e190df35920f43daff7bf1c5fa85  LogC3-EI800-DR-Boost-on.bin
+70bbc3e5950724992c5d7f883fbc3616560d1e34cbf52e027fa80e9f3e48f707  LogC3-EI800-gamma-knots.csv
+6b81a12c5fca7177b892ed6a67bcdc3e7bb38ed6f3fd038cf5264dd3316f6f71  evidence/S5IIX-V27-VLog-k78-stock.hex
